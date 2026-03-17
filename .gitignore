@@ -1,0 +1,25 @@
+# Build artifacts
+dist/
+build/
+*.egg-info/
+__pycache__/
+*.pyc
+
+# Virtual environments
+test_env/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Cache (the enriched parquet is large)
+*.parquet
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Pytest
+.pytest_cache/
