@@ -94,11 +94,11 @@ This package enriches each event with:
 
 The dataset shows 498 events in 2000 and 402,012 in 2024. This does not mean floods increased 807x. The data is extracted from news articles, and digital news coverage grew dramatically over this period. Any trend analysis should account for this reporting bias. Use `db.bias_check()` and `db.plot_bias()` to visualize this.
 
-![Bias Analysis](charts/02_bias_normalized.png)
+![Bias Analysis](https://raw.githubusercontent.com/SharathSivamalaisamy/groundsource/main/charts/02_bias_normalized.png)
 
 ## Top Countries by Events Detected
 
-![Top Countries](charts/04_top_countries.png)
+![Top Countries](https://raw.githubusercontent.com/SharathSivamalaisamy/groundsource/main/charts/04_top_countries.png)
 
 ## Dataset
 

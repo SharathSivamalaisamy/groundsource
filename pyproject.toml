@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "groundsource"
-version = "0.1.0"
+version = "0.1.1"
 description = "Python package for Google's Groundsource flash flood dataset — 2.6M events, 150+ countries, 2000–2026"
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.9"
 authors = [
-    {name = "Shara"},
+    {name = "Sharath Sivamalaisamy"},
 ]
 keywords = [
     "flood", "flash-flood", "climate", "groundsource", "google",
@@ -38,9 +38,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/sharanry/groundsource"
-Repository = "https://github.com/sharanry/groundsource"
-Issues = "https://github.com/sharanry/groundsource/issues"
+Homepage = "https://github.com/SharathSivamalaisamy/groundsource"
+Repository = "https://github.com/SharathSivamalaisamy/groundsource"
+Issues = "https://github.com/SharathSivamalaisamy/groundsource/issues"
 
 [project.optional-dependencies]
 dev = ["pytest>=7.0"]
